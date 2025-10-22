@@ -1,0 +1,11 @@
+[package]
+name = "hash_finder"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sha2 = "0.10"
+crossbeam-channel = "0.5"
+num_cpus = "1.16"
+hex = "0.4"
+
